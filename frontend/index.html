@@ -1,0 +1,20 @@
+<html ng-app="courseApp">
+
+<head>
+    <title>Course Management</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/angular-route/1.8.3/angular-route.min.js"></script>
+    <script src="app.js"></script>
+    <script src="./service/CourseService.js"></script>
+</head>
+
+<body>
+    <h2>Course Management System</h2>
+    <a href="#!/">Home</a>
+    <a href="#!/courses">Courses</a>
+    <a href="#!/add-course">Add Course</a>
+
+    <div ng-view></div>
+</body>
+
+</html>

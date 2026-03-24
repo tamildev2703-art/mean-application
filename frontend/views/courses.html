@@ -1,0 +1,18 @@
+<h2>Available Courses</h2>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Duration</th>
+        <th>Fee</th>
+        <th>Action</th>
+    </tr>
+    <tr ng-repeat="c in courses">
+        <td>{{c.name}}</td>
+        <td>{{c.duration}}</td>
+        <td>{{c.fee}}</td>
+        <td>
+            <button ng-click="deleteCourse(c._id)">Delete</button>
+        </td>
+    </tr>
+</table>
